@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+plotly
+akshare>=1.11.0
+scikit-learn
+ta
+tensorflow>=2.12.0
+streamlit-autorefresh
+pandas-datareader
+opencv-python-headless
+pytesseract
+Pillow
